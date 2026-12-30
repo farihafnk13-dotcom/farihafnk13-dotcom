@@ -30,25 +30,26 @@ scalable SaaS products.
 
 ## 🛠️ Skills & Tools
 
-### Programming & Web Development
+### Web Development & Programming
 
-![HTML5](https://img.shields.io/badge/HTML5-F1EDF9?style=flat&logo=html5)
-![CSS3](https://img.shields.io/badge/CSS3-F1EDF9?style=flat&logo=css&logoColor=663399)
-![JavaScript](https://img.shields.io/badge/JavaScript-F1EDF9?style=flat&logo=javascript)
-![MySQL](https://img.shields.io/badge/MySQL-F1EDF9?style=flat&logo=mysql)
-![Git](https://img.shields.io/badge/Git-F1EDF9?style=flat&logo=git)
-![GitHub](https://img.shields.io/badge/GitHub-F1EDF9?style=flat&logo=github&logoColor=663399)
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-### AI & Product Building
+### Tools & Platforms
 
-![ChatGPT](https://img.shields.io/badge/ChatGPT-F8F5FF?style=flat&logo=openai)
-![Claude](https://img.shields.io/badge/Claude-F8F5FF?style=flat&logo=anthropic)
-![Gemini](https://img.shields.io/badge/Gemini-F8F5FF?style=flat&logo=googlegemini)
-![Lovable](https://img.shields.io/badge/Lovable-F8F5FF?style=flat)
-![VS Code](https://img.shields.io/badge/VS_Code-F8F5FF?style=flat)
-![Render](https://img.shields.io/badge/Render-F8F5FF?style=flat&logo=render)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
+![XAMPP](https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white)
 
----
+### AI & Product Exploration
+
+![ChatGPT](https://img.shields.io/badge/ChatGPT-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge)
+![Gemini](https://img.shields.io/badge/Gemini-886FBF?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Lovable](https://img.shields.io/badge/Lovable-FFB6C1?style=for-the-badge)
 
 ## 🚀 Featured Projects
 
@@ -95,18 +96,27 @@ learning JavaScript and DOM manipulation.
 
 ---
 
-## 🏆 Achievements & Communities
+## 🏆 Achievements & Recognition
+
+### Leadership & Recognition
 
 - 🌟 Women AI Builders — Global Ambassador
-- 🏅 NASA — Galactic Problem Solver recognition
-- 🚀 NASA Space Apps Challenge participant
-- 🏆 Blockchain and AI Olympiad Bangladesh — Finalist
-- 💻 CodeAlpha — Virtual Internship in AI
-- 📚 UniAthena — Basics of Artificial Intelligence
-- 🌐 Microsoft Student Ambassador Community
-- ✨ Lovable — She Built It Collective
+- 🏅 NASA — Galactic Problem Solver Recognition
 
----
+### Competitions & Challenges
+
+- 🏆 Blockchain & AI Olympiad Bangladesh
+  — Finalist | Top 25 with team
+- 🚀 NASA International Space Apps Challenge
+  — Participant
+- ✨ Lovable — She Built It Collective
+- 🌱 GP Futuremaker — Participant
+
+### Experience & Certifications
+
+- 💻 CodeAlpha — AI Virtual Internship
+- 📜 UniAthena — Basics of Artificial Intelligence
+- 🌐 Microsoft Student Ambassador Community
 
 ## 📚 Currently Learning
 
