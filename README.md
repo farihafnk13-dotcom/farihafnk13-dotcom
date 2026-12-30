@@ -1,16 +1,13 @@
-## Hi there 👋
+Hi, I'm **Fariha Nowreen Khan** 👋
 
-<!--
-**farihafnk13-dotcom/farihafnk13-dotcom** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science & Engineering undergraduate at BAUST, Khulna, Bangladesh.
 
-Here are some ideas to get you started:
+I'm an aspiring AI Solution Engineer passionate about building AI-powered products that solve real-world problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy exploring the intersection of Artificial Intelligence, product development and entrepreneurship. My goal is to build meaningful technology and scalable SaaS solutions that create real impact.
+
+- 🔭 Currently building AI-powered products
+- 🌱 Learning JavaScript, web development, and AI-assisted product development
+- 💡 Interested in AI solutions, SaaS, and technology entrepreneurship
+- 🌍 Building from Bangladesh with a global mindset
+- 🚀 Turning ideas into practical digital products
